@@ -1,16 +1,53 @@
-## Hi there 👋
 
-<!--
-**nitikagoyal-code/nitikagoyal-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Nitika Goyal! 👋
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024–28)
+- 💻 Currently learning Python, Linux Shell Scripting, and Git/GitHub
+- 🌱 Exploring programming, software development, and problem-solving
+- 🚀 Interested in AI/ML, Cybersecurity, and Full-Stack Development
+- 📚 Working on improving my coding skills through projects and practice
+
+## Technical Skills
+
+| Category | Technologies |
+|----------|--------------|
+| Languages | Python (Beginner), HTML, CSS, Bash |
+| Tools | Git, GitHub, VS Code, Linux Terminal |
+| Concepts | OOP, File Handling, Data Structures, REST APIs |
+| Platforms | Windows, Linux |
+
+## Featured Projects
+
+### 1. CSE103 Lab — LAB 3
+- Practicing Git workflows and GitHub collaboration
+- Learning API interaction and Markdown documentation
+
+### 2. Smart Attendance Tracker
+- Python-based attendance management system
+- Uses classes, dictionaries, and CSV file handling
+- Implements custom exception handling
+
+### 3. IoT Based Borewell Groundwater Monitoring System
+- Semester 1 engineering project
+- Exploring ESP32 and sensor-based monitoring
+- Working with Arduino IDE and Blynk
+
+## Currently Working On
+
+- Strengthening my Python programming fundamentals
+- Learning Linux commands and shell scripting
+- Practicing Git and GitHub workflows
+- Building semester 1 engineering and programming projects
+- Developing consistent problem-solving habits
+
+## Connect With Me
+
+- LinkedIn:https://www.linkedin.com/in/nitika-goyal-86a017416
+- Email: goyalnitika24042008@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
+
