@@ -3,7 +3,7 @@
 
 ## About Me
 
-- 🎓 B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024–28)
+- 🎓 B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024–30)
 - 💻 Currently learning Python, Linux Shell Scripting, and Git/GitHub
 - 🌱 Exploring programming, software development, and problem-solving
 - 🚀 Interested in AI/ML, Cybersecurity, and Full-Stack Development
