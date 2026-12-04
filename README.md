@@ -19,17 +19,24 @@
 | Platforms | Windows, Linux |
 
 ## Featured Projects
+### 1. DeveloperPortfolio
 
-### 1. CSE103 Lab — LAB 3
+- Personal technical portfolio and career roadmap
+- Documents programming skills, projects and learning progress
+- Built using Git, GitHub, Linux and Markdown
+
+GitHub: https://github.com/nitikagoyal-code/DeveloperPortfolio
+
+### 2. CSE103 Lab — LAB 3
 - Practicing Git workflows and GitHub collaboration
 - Learning API interaction and Markdown documentation
 
-### 2. Smart Attendance Tracker
+### 3. Smart Attendance Tracker
 - Python-based attendance management system
 - Uses classes, dictionaries, and CSV file handling
 - Implements custom exception handling
 
-### 3. IoT Based Borewell Groundwater Monitoring System
+### 4. IoT Based Borewell Groundwater Monitoring System
 - Semester 1 engineering project
 - Exploring ESP32 and sensor-based monitoring
 - Working with Arduino IDE and Blynk
